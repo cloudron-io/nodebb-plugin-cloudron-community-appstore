@@ -13,7 +13,7 @@ Requires NodeBB 4.14 or newer. NodeBB 3.x and older are not supported.
 1. Install and activate the plugin, then rebuild NodeBB.
 2. Open **ACP > Plugins > Community Appstore**, enter the appstore URL and click **Generate** for the API secret. Save.
 3. Set the same secret as `FORUM_API_SECRET` in the appstore's `env.sh` and restart it.
-4. Open **ACP > Extend > Widgets** and drop the **Community Appstore apps** widget into the `profile-aboutme-after` (or `-before`) area of the Harmony account/profile template.
+4. Open **ACP > Extend > Widgets**, pick the `account/profile.tpl` template and drop the **Community Appstore apps** widget into **About me (after)**. With the Harmony theme the apps are shown as cards next to the profile stats.
 
 ## Privacy
 

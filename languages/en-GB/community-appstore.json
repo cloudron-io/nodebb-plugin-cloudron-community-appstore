@@ -6,5 +6,5 @@
 	"admin.api-secret": "API secret",
 	"admin.api-secret-help": "Set the same value as FORUM_API_SECRET in the appstore. The lookup endpoint rejects every request while this is empty.",
 	"admin.generate": "Generate",
-	"widget.title": "Community apps"
+	"widget.label": "Community app"
 }

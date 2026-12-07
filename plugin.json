@@ -23,6 +23,9 @@
     "scss": [
         "scss/community-appstore.scss"
     ],
+    "scripts": [
+        "public/lib/main.js"
+    ],
     "modules": {
         "../admin/plugins/community-appstore.js": "./public/lib/admin.js"
     },

@@ -1,16 +1,13 @@
-<div class="community-appstore-apps mb-3">
-	<h6 class="fw-semibold mb-2">{{tx("community-appstore:widget.title")}}</h6>
-	<ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+<div class="community-appstore-apps container mb-5">
+	<div class="row row-cols-2 row-cols-xl-3 row-cols-xxl-4 g-2">
 		{{{ each apps }}}
-		<li>
-			<a class="d-flex align-items-center gap-2 text-reset text-decoration-none" href="{./url}" target="_blank" rel="noopener">
-				<img class="community-appstore-icon rounded" src="{./iconUrl}" alt="" loading="lazy" />
-				<span class="d-flex flex-column">
-					<span class="fw-semibold">{./title}</span>
-					{{{ if ./tagline }}}<span class="text-muted text-sm">{./tagline}</span>{{{ end }}}
-				</span>
+		<div class="stat">
+			<a class="align-items-center justify-content-center card card-header p-3 border-0 rounded-1 h-100 gap-2 text-reset text-decoration-none" href="{./url}" title="{./tagline}" target="_blank" rel="noopener">
+				<span class="stat-label text-xs fw-semibold"><i class="text-muted fa-solid fa-cube"></i> <span>{{tx("community-appstore:widget.label")}}</span></span>
+				<img class="community-appstore-icon" src="{./iconUrl}" alt="" loading="lazy" />
+				<span class="text-center text-break w-100 px-2 fs-6 ff-secondary">{./title}</span>
 			</a>
-		</li>
+		</div>
 		{{{ end }}}
-	</ul>
+	</div>
 </div>

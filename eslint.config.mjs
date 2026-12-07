@@ -45,6 +45,8 @@ export default [
 				app: 'readonly',
 				bootbox: 'readonly',
 				crypto: 'readonly',
+				ajaxify: 'readonly',
+				document: 'readonly',
 				config: 'readonly',
 				socket: 'readonly',
 				t: 'readonly',
