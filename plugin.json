@@ -1,0 +1,31 @@
+{
+    "id": "nodebb-plugin-cloudron-community-appstore",
+    "url": "https://github.com/BrutalBirdie/nodebb-plugin-cloudron-community-appstore",
+    "library": "./library.js",
+    "hooks": [
+        {
+            "hook": "static:app.load",
+            "method": "init"
+        },
+        {
+            "hook": "filter:admin.header.build",
+            "method": "addAdminNavigation"
+        },
+        {
+            "hook": "filter:widgets.getWidgets",
+            "method": "defineWidgets"
+        },
+        {
+            "hook": "filter:widget.render:community_appstore_apps",
+            "method": "renderAppsWidget"
+        }
+    ],
+    "scss": [
+        "scss/community-appstore.scss"
+    ],
+    "modules": {
+        "../admin/plugins/community-appstore.js": "./public/lib/admin.js"
+    },
+    "templates": "templates",
+    "languages": "languages"
+}

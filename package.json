@@ -1,0 +1,31 @@
+{
+  "name": "nodebb-plugin-cloudron-community-appstore",
+  "version": "1.0.0",
+  "description": "Links NodeBB users to their Cloudron Community Appstore apps by confirmed email and shows those apps on the user profile.",
+  "main": "library.js",
+  "author": "BrutalBirdie",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BrutalBirdie/nodebb-plugin-cloudron-community-appstore"
+  },
+  "scripts": {
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "keywords": [
+    "nodebb",
+    "plugin",
+    "cloudron",
+    "appstore",
+    "reputation"
+  ],
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/BrutalBirdie/nodebb-plugin-cloudron-community-appstore/issues"
+  },
+  "nbbpm": {
+    "compatibility": "^4.14.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+	"admin.title": "Community Appstore",
+	"admin.intro": "Links forum users to their Cloudron Community Appstore apps when both use the same confirmed email. The appstore reads reputation, join date, last online and public profile links from the forum, and the forum lists each user's apps through the \"Community Appstore apps\" widget.",
+	"admin.store-url": "Appstore URL",
+	"admin.store-url-help": "Base URL of the Community Appstore. The widget shows nothing while this is empty.",
+	"admin.api-secret": "API secret",
+	"admin.api-secret-help": "Set the same value as FORUM_API_SECRET in the appstore. The lookup endpoint rejects every request while this is empty.",
+	"admin.generate": "Generate",
+	"widget.title": "Community apps"
+}
